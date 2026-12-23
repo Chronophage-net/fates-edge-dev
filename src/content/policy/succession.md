@@ -18,7 +18,7 @@ depend on the author staying active:
 
 - The web client and other application code are **MIT**-licensed.
 - The AI GM Bot is **AGPL-3.0**-licensed.
-- The SRD is **CC BY-NC-SA 4.0**.
+- The marked [SRD] rules are **CC BY-NC-SA 4.0**.
 - The [Community Content Program](/community-content)'s commercial grant
   is a standing, revocable-only-for-cause permission, not something that
   needs to be renewed or re-granted.
