@@ -57,6 +57,18 @@ exception to that.
   remain CC BY‑NC‑SA — if you redistribute those portions on their own,
   ShareAlike still applies to them.
 
+## How Modern Noir builds a city
+
+In [Modern Noir](https://fates-edge.com/data/docs/expansions/Fates_-_Edge_-_-Modern-_-Noir.html), a dead dockworker keeps signing safety inspections. His widow wants his wages. At dawn a loaded crane will swing across a passenger walkway. What can the investigators prove before then?
+
+**Start with the marked rules.** An investigator rolls Presence + Insight to get a certified copy of a check. Three successes meet DV 3. A Story Beat gives the GM a complication. The investigator gets the copy, and a duplicate prints at the superintendent’s desk. The same resolution procedure works in any city.
+
+**Give the rules a place to live.** In Coldharbor a ward accepts a dead man’s signature. A Runekeeper can be the night engineer responsible for that ward. The expansion adds its own Investigation Points, evidence grades and Vice Timer. The generic Runekeeper rules are [SRD]. Coldharbor, its people and cases, the module assets and the expansion’s unmarked text remain reserved.
+
+**Publish your own version.** Imagine a mountain town where a bell certifies that a rescue crew has returned. Tonight it rang while the crew was still underground. Who gets paid when the bell rings? Who would notice a second ringing? Write your own witnesses, local customs, complications and ending. A qualifying original case can be sold under this program with the required notice below.
+
+*Modern Noir* is an official example of the design approach. Independent publishers use their own branding. Selling a Coldharbor adventure or repackaging the official module requires separate written permission.
+
 ## Required Notice
 
 Every product using this program must carry a compatibility statement
